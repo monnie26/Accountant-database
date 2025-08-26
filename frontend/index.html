@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accounting App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Accounting Entries</h1>
+
+    <form id="entryForm">
+        <input type="hidden" id="entryId">
+        <input type="date" id="date" required>
+        <input type="text" id="description" placeholder="Description" required>
+        <select id="type" required>
+            <option value="Income">Income</option>
+            <option value="Expense">Expense</option>
+        </select>
+        <input type="number" id="amount" placeholder="Amount" step="0.01" required>
+        <button type="submit">Add Entry</button>
+        <button type="button" id="updateBtn" style="display:none;">Update Entry</button>
+    </form>
+    <table>
+            <tr>
+                <th>Date</th>
+                <th>Description</th>
+                <th>Type</th>
+                <th>Amount</th>
+            </tr>
+        <tbody id="entriesTable"></tbody>
+    </table>
+    <script src="script.js"></script>
+</body>
+</html>

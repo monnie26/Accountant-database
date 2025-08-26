@@ -1,0 +1,33 @@
+*{
+    background-color: rgb(154, 179, 190);
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+input, select, button {
+    margin: 5px;
+    padding: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+    font-style: italic;
+}
+
+button {
+    cursor: pointer;
+}
